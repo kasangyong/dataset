@@ -2506,3 +2506,5 @@
 {"bytes_curated": 0, "bytes_raw": 0, "dt": "2026-11-27", "duration_s": 0.064, "error": "EmptyPayloadError: arxiv_papers returned no records for 2026-11-27", "invalid_rows": 0, "rows": 0, "run_at": "2026-11-30T02:26:20Z", "source": "arxiv_papers", "status": "failed"}
 {"bytes_curated": 0, "bytes_raw": 88, "dt": "2026-11-28", "duration_s": 0.12, "error": null, "invalid_rows": 0, "rows": 0, "run_at": "2026-11-30T02:26:21Z", "source": "clinical_trials", "status": "ok"}
 {"bytes_curated": 33194, "bytes_raw": 18011, "dt": "2026-11-30", "duration_s": 0.099, "error": null, "invalid_rows": 0, "rows": 100, "run_at": "2026-11-30T02:26:21Z", "source": "crypto_markets", "status": "ok"}
+{"bytes_curated": 109237, "bytes_raw": 18475, "dt": "2026-11-30", "duration_s": 1.207, "error": null, "invalid_rows": 0, "rows": 214, "run_at": "2026-11-30T04:01:46Z", "source": "yna_news", "status": "ok"}
+{"bytes_curated": 1462, "bytes_raw": 8817, "dt": "2026-11-30", "duration_s": 0.614, "error": null, "invalid_rows": 0, "rows": 1, "run_at": "2026-11-30T04:01:46Z", "source": "geeknews", "status": "ok"}
