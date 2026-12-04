@@ -2566,3 +2566,5 @@
 {"bytes_curated": 0, "bytes_raw": 0, "dt": "2026-12-01", "duration_s": 0.094, "error": "FetchError: http://export.arxiv.org/api/query returned 429: Rate exceeded.", "invalid_rows": 0, "rows": 0, "run_at": "2026-12-03T20:52:18Z", "source": "arxiv_papers", "status": "failed"}
 {"bytes_curated": 487154, "bytes_raw": 817553, "dt": "2026-12-02", "duration_s": 0.406, "error": null, "invalid_rows": 0, "rows": 251, "run_at": "2026-12-03T20:52:18Z", "source": "clinical_trials", "status": "ok"}
 {"bytes_curated": 33368, "bytes_raw": 18560, "dt": "2026-12-04", "duration_s": 0.033, "error": null, "invalid_rows": 0, "rows": 100, "run_at": "2026-12-03T20:52:18Z", "source": "crypto_markets", "status": "ok"}
+{"bytes_curated": 62139, "bytes_raw": 19018, "dt": "2026-12-04", "duration_s": 1.278, "error": null, "invalid_rows": 0, "rows": 120, "run_at": "2026-12-04T05:29:02Z", "source": "yna_news", "status": "ok"}
+{"bytes_curated": 1062, "bytes_raw": 9241, "dt": "2026-12-04", "duration_s": 1.149, "error": null, "invalid_rows": 0, "rows": 1, "run_at": "2026-12-04T05:29:04Z", "source": "geeknews", "status": "ok"}
