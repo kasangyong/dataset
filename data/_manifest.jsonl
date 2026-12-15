@@ -2757,3 +2757,5 @@
 {"bytes_curated": 845333, "bytes_raw": 309412, "dt": "2026-12-10", "duration_s": 14.353, "error": null, "invalid_rows": 0, "rows": 437, "run_at": "2026-12-14T09:19:50Z", "source": "arxiv_papers", "status": "ok"}
 {"bytes_curated": 803473, "bytes_raw": 296504, "dt": "2026-12-09", "duration_s": 14.476, "error": null, "invalid_rows": 0, "rows": 422, "run_at": "2026-12-14T09:20:04Z", "source": "arxiv_papers", "status": "ok"}
 {"bytes_curated": 1047489, "bytes_raw": 387136, "dt": "2026-12-08", "duration_s": 18.278, "error": null, "invalid_rows": 0, "rows": 533, "run_at": "2026-12-14T09:20:23Z", "source": "arxiv_papers", "status": "ok"}
+{"bytes_curated": 62397, "bytes_raw": 18241, "dt": "2026-12-15", "duration_s": 1.15, "error": null, "invalid_rows": 0, "rows": 120, "run_at": "2026-12-15T06:21:02Z", "source": "yna_news", "status": "ok"}
+{"bytes_curated": 1053, "bytes_raw": 9080, "dt": "2026-12-15", "duration_s": 0.851, "error": null, "invalid_rows": 0, "rows": 1, "run_at": "2026-12-15T06:21:03Z", "source": "geeknews", "status": "ok"}
