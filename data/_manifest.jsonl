@@ -2783,3 +2783,5 @@
 {"bytes_curated": 0, "bytes_raw": 88, "dt": "2026-12-13", "duration_s": 0.059, "error": null, "invalid_rows": 0, "rows": 0, "run_at": "2026-12-15T15:17:31Z", "source": "clinical_trials", "status": "ok"}
 {"bytes_curated": 906259, "bytes_raw": 329703, "dt": "2026-12-11", "duration_s": 14.111, "error": null, "invalid_rows": 0, "rows": 461, "run_at": "2026-12-15T15:17:45Z", "source": "arxiv_papers", "status": "ok"}
 {"bytes_curated": 882479, "bytes_raw": 312791, "dt": "2026-12-10", "duration_s": 29.62, "error": null, "invalid_rows": 0, "rows": 456, "run_at": "2026-12-15T15:18:15Z", "source": "arxiv_papers", "status": "ok"}
+{"bytes_curated": 63416, "bytes_raw": 19079, "dt": "2026-12-16", "duration_s": 0.917, "error": null, "invalid_rows": 0, "rows": 120, "run_at": "2026-12-16T02:33:25Z", "source": "yna_news", "status": "ok"}
+{"bytes_curated": 924, "bytes_raw": 8921, "dt": "2026-12-16", "duration_s": 0.914, "error": null, "invalid_rows": 0, "rows": 1, "run_at": "2026-12-16T02:33:26Z", "source": "geeknews", "status": "ok"}
