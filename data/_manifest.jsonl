@@ -2800,3 +2800,5 @@
 {"bytes_curated": 33386, "bytes_raw": 18290, "dt": "2026-12-16", "duration_s": 0.146, "error": null, "invalid_rows": 0, "rows": 100, "run_at": "2026-12-16T09:29:06Z", "source": "crypto_markets", "status": "ok"}
 {"bytes_curated": 124476, "bytes_raw": 17929, "dt": "2026-12-16", "duration_s": 1.299, "error": null, "invalid_rows": 0, "rows": 240, "run_at": "2026-12-16T14:03:33Z", "source": "yna_news", "status": "ok"}
 {"bytes_curated": 924, "bytes_raw": 9191, "dt": "2026-12-16", "duration_s": 1.044, "error": null, "invalid_rows": 0, "rows": 1, "run_at": "2026-12-16T14:03:34Z", "source": "geeknews", "status": "ok"}
+{"bytes_curated": 61601, "bytes_raw": 19207, "dt": "2026-12-17", "duration_s": 1.619, "error": null, "invalid_rows": 0, "rows": 120, "run_at": "2026-12-16T22:17:32Z", "source": "yna_news", "status": "ok"}
+{"bytes_curated": 1061, "bytes_raw": 8631, "dt": "2026-12-17", "duration_s": 0.907, "error": null, "invalid_rows": 0, "rows": 1, "run_at": "2026-12-16T22:17:33Z", "source": "geeknews", "status": "ok"}
