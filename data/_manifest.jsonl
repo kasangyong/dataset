@@ -2846,3 +2846,16 @@
 {"bytes_curated": 1019, "bytes_raw": 9737, "dt": "2026-12-19", "duration_s": 0.814, "error": null, "invalid_rows": 0, "rows": 1, "run_at": "2026-12-18T16:43:25Z", "source": "geeknews", "status": "ok"}
 {"bytes_curated": 17699, "bytes_raw": 17585, "dt": "2026-12-19", "duration_s": 0.979, "error": null, "invalid_rows": 0, "rows": 34, "run_at": "2026-12-18T20:59:31Z", "source": "yna_news", "status": "ok"}
 {"bytes_curated": 1019, "bytes_raw": 9124, "dt": "2026-12-19", "duration_s": 0.553, "error": null, "invalid_rows": 0, "rows": 1, "run_at": "2026-12-18T20:59:31Z", "source": "geeknews", "status": "ok"}
+{"bytes_curated": 4468, "bytes_raw": 323, "dt": "2026-12-18", "duration_s": 0.113, "error": null, "invalid_rows": 0, "rows": 29, "run_at": "2026-12-19T00:04:51Z", "source": "fx_rates", "status": "ok"}
+{"bytes_curated": 48686, "bytes_raw": 50444, "dt": "2026-12-18", "duration_s": 2.24, "error": null, "invalid_rows": 0, "rows": 100, "run_at": "2026-12-19T00:04:54Z", "source": "github_repos", "status": "ok"}
+{"bytes_curated": 32249, "bytes_raw": 25360, "dt": "2026-12-18", "duration_s": 1.015, "error": null, "invalid_rows": 0, "rows": 100, "run_at": "2026-12-19T00:04:55Z", "source": "hn_stories", "status": "ok"}
+{"bytes_curated": 146450, "bytes_raw": 28965, "dt": "2026-12-17", "duration_s": 0.164, "error": null, "invalid_rows": 0, "rows": 1000, "run_at": "2026-12-19T00:04:55Z", "source": "wikipedia_top", "status": "ok"}
+{"bytes_curated": 17504, "bytes_raw": 5045, "dt": "2026-12-18", "duration_s": 0.21, "error": null, "invalid_rows": 0, "rows": 43, "run_at": "2026-12-19T00:04:55Z", "source": "earthquakes", "status": "ok"}
+{"bytes_curated": 1887, "bytes_raw": 713, "dt": "2026-12-18", "duration_s": 4.347, "error": null, "invalid_rows": 0, "rows": 8, "run_at": "2026-12-19T00:05:00Z", "source": "city_weather", "status": "ok"}
+{"bytes_curated": 4112, "bytes_raw": 78733, "dt": "2026-12-18", "duration_s": 8.089, "error": null, "invalid_rows": 0, "rows": 7, "run_at": "2026-12-19T00:05:08Z", "source": "fact_checks", "status": "ok"}
+{"bytes_curated": 769401, "bytes_raw": 290932, "dt": "2026-12-16", "duration_s": 19.35, "error": null, "invalid_rows": 0, "rows": 399, "run_at": "2026-12-19T00:05:27Z", "source": "arxiv_papers", "status": "ok"}
+{"bytes_curated": 423458, "bytes_raw": 699280, "dt": "2026-12-17", "duration_s": 0.571, "error": null, "invalid_rows": 0, "rows": 208, "run_at": "2026-12-19T00:05:28Z", "source": "clinical_trials", "status": "ok"}
+{"bytes_curated": 33370, "bytes_raw": 17899, "dt": "2026-12-19", "duration_s": 0.168, "error": null, "invalid_rows": 0, "rows": 100, "run_at": "2026-12-19T00:05:28Z", "source": "crypto_markets", "status": "ok"}
+{"bytes_curated": 906065, "bytes_raw": 333455, "dt": "2026-12-15", "duration_s": 41.338, "error": null, "invalid_rows": 0, "rows": 468, "run_at": "2026-12-19T00:06:10Z", "source": "arxiv_papers", "status": "ok"}
+{"bytes_curated": 734619, "bytes_raw": 267163, "dt": "2026-12-14", "duration_s": 35.302, "error": null, "invalid_rows": 0, "rows": 379, "run_at": "2026-12-19T00:06:45Z", "source": "arxiv_papers", "status": "ok"}
+{"bytes_curated": 453630, "bytes_raw": 163143, "dt": "2026-12-13", "duration_s": 17.63, "error": null, "invalid_rows": 0, "rows": 237, "run_at": "2026-12-19T00:07:03Z", "source": "arxiv_papers", "status": "ok"}
