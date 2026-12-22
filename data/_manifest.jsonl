@@ -2922,3 +2922,5 @@
 {"bytes_curated": 0, "bytes_raw": 0, "dt": "2026-12-22", "duration_s": 1.477, "error": "ParseError: not well-formed (invalid token): line 1157, column 80", "invalid_rows": 0, "rows": 0, "run_at": "2026-12-21T18:44:45Z", "source": "yna_news", "status": "failed"}
 {"bytes_curated": 0, "bytes_raw": 0, "dt": "2026-12-22", "duration_s": 1.903, "error": "ParseError: not well-formed (invalid token): line 1157, column 80", "invalid_rows": 0, "rows": 0, "run_at": "2026-12-21T18:45:22Z", "source": "yna_news", "status": "failed"}
 {"bytes_curated": 1030, "bytes_raw": 9423, "dt": "2026-12-22", "duration_s": 0.867, "error": null, "invalid_rows": 0, "rows": 1, "run_at": "2026-12-21T18:45:23Z", "source": "geeknews", "status": "ok"}
+{"bytes_curated": 63396, "bytes_raw": 18866, "dt": "2026-12-22", "duration_s": 1.783, "error": null, "invalid_rows": 0, "rows": 120, "run_at": "2026-12-22T01:14:11Z", "source": "yna_news", "status": "ok"}
+{"bytes_curated": 1030, "bytes_raw": 8439, "dt": "2026-12-22", "duration_s": 0.817, "error": null, "invalid_rows": 0, "rows": 1, "run_at": "2026-12-22T01:14:12Z", "source": "geeknews", "status": "ok"}
