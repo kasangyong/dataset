@@ -2963,3 +2963,5 @@
 {"bytes_curated": 0, "bytes_raw": 0, "dt": "2026-12-18", "duration_s": 55.514, "error": "FetchError: http://export.arxiv.org/api/query returned 429: Rate exceeded.", "invalid_rows": 0, "rows": 0, "run_at": "2026-12-23T01:05:30Z", "source": "arxiv_papers", "status": "failed"}
 {"bytes_curated": 0, "bytes_raw": 0, "dt": "2026-12-17", "duration_s": 116.751, "error": "FetchError: http://export.arxiv.org/api/query returned 429: Rate exceeded.", "invalid_rows": 0, "rows": 0, "run_at": "2026-12-23T01:07:27Z", "source": "arxiv_papers", "status": "failed"}
 {"bytes_curated": 970542, "bytes_raw": 341458, "dt": "2026-12-17", "duration_s": 38.679, "error": null, "invalid_rows": 0, "rows": 494, "run_at": "2026-12-23T01:08:10Z", "source": "arxiv_papers", "status": "ok"}
+{"bytes_curated": 100023, "bytes_raw": 18542, "dt": "2026-12-23", "duration_s": 3.96, "error": null, "invalid_rows": 0, "rows": 194, "run_at": "2026-12-23T01:36:58Z", "source": "yna_news", "status": "ok"}
+{"bytes_curated": 1049, "bytes_raw": 8929, "dt": "2026-12-23", "duration_s": 0.821, "error": null, "invalid_rows": 0, "rows": 1, "run_at": "2026-12-23T01:36:59Z", "source": "geeknews", "status": "ok"}
